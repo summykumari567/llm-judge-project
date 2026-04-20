@@ -1,0 +1,14 @@
+[
+    {
+      "question": "Explain AI",
+      "response_a": "Artificial Intelligence is a field that builds smart systems.",
+      "response_b": "AI means machines that think.",
+      "human_label": "A"
+    },
+    {
+      "question": "What is Python?",
+      "response_a": "Python is a programming language.",
+      "response_b": "Python is a programming language.",
+      "human_label": "TIE"
+    }
+  ]
